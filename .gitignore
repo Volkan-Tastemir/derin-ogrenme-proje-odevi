@@ -1,0 +1,10 @@
+out/
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.safetensors
+.DS_Store
+.venv/
+indirilenler/
+ciktilar/checkpoints/
+ciktilar/berturk_model/
